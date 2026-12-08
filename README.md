@@ -90,3 +90,20 @@ enterprise-ai-chatbot/
 
 ## 📸 Screenshots
 *(Add screenshots of your running chat interface and mobile view here before final submission)*
+
+## 🧪 Tests and CI/CD
+
+Install the development dependencies and run the test suite locally:
+
+```bash
+python -m pip install -r requirements-dev.txt
+python -m pytest -q
+```
+
+GitHub Actions runs the tests on pushes, pull requests, and manual workflow
+dispatches. A successful push to `main` triggers a production deployment to
+Vercel. Add these repository Actions secrets to enable deployment:
+
+- `VERCEL_TOKEN`
+- `VERCEL_ORG_ID`
+- `VERCEL_PROJECT_ID`

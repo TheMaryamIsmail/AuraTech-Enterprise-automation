@@ -1,6 +1,6 @@
 # 🤖 AuraTech Enterprise AI Customer Support Chatbot
 
-An enterprise-grade AI Customer Support Assistant built with **FastAPI**, **Groq LLM (`llama-3.3-70b-versatile`)**, and a responsive **Glassmorphism UI**. Designed to automate high-volume customer queries with multi-turn conversation memory, strict error handling, and production-ready security.
+An enterprise-grade AI Customer Support Assistant built with **FastAPI**, **Groq LLM (`openai/gpt-oss-120b`)**, and a responsive **Glassmorphism UI**. Designed to automate high-volume customer queries with multi-turn conversation memory, strict error handling, and production-ready security.
 
 ---
 
@@ -11,7 +11,7 @@ This application solves that by providing an intelligent, context-aware AI suppo
 ---
 
 ## ✨ Key Features
-- **AI Chat Engine (Groq LPU):** Powered by `llama-3.3-70b-versatile` for ultra-low-latency, accurate enterprise support responses.
+- **AI Chat Engine (Groq LPU):** Powered by `openai/gpt-oss-120b` for ultra-low-latency, accurate enterprise support responses.
 - **Conversation Memory:** Maintains multi-turn session history across both backend session storage and frontend state fallback (serverless-ready).
 - **Enterprise AI Persona:** Configured with a dedicated system prompt enforcing polite communication, structured troubleshooting steps, and escalation rules.
 - **Robust Error Handling:** Gracefully handles empty messages, missing/invalid API keys, rate limits (`429`), and network errors with clear UI alerts.
@@ -89,14 +89,15 @@ enterprise-ai-chatbot/
 ---
 
 ## 📸 Screenshots
-*(Add screenshots of your running chat interface and mobile view here before final submission)*
+<img width="767" height="531" alt="image" src="https://github.com/user-attachments/assets/10a82ce0-bbb1-4051-8396-28549a7bc7c3" />
+
 
 ## 🧪 Tests and CI/CD
 
 Install the development dependencies and run the test suite locally:
 
 ```bash
-python -m pip install -r requirements-dev.txt
+python -m pip install -r requirements.txt
 python -m pytest -q
 ```
 

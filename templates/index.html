@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AuraTech Enterprise Support | AI Assistant</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <main class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-logo">AI</div>
+                <div>
+                    <h1>AuraTech</h1>
+                    <span>Enterprise Support</span>
+                </div>
+            </div>
+
+            <button id="new-chat-btn" class="new-chat-btn" title="Clear conversation memory">
+                <span>+</span> New Conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="section-label">QUICK TOPICS</p>
+                <div class="quick-prompts">
+                    <button class="prompt-chip" data-prompt="How can I reset my enterprise account password and enable 2FA?">🔐 Account & 2FA Reset</button>
+                    <button class="prompt-chip" data-prompt="Where can I download my monthly GST/tax invoices for our company plan?">💳 Billing & Invoices</button>
+                    <button class="prompt-chip" data-prompt="Our API webhook is returning a 429 rate limit error. How do we resolve this?">⚙️ API Troubleshooting</button>
+                    <button class="prompt-chip" data-prompt="What is included in your Enterprise SLA and 24/7 priority support?">🛡️ Enterprise SLA Info</button>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <div class="status-badge">
+                    <span class="status-dot"></span>
+                    <span>Groq Llama-3.3 70B Online</span>
+                </div>
+                <p class="memory-note">Context Memory Active</p>
+            </div>
+        </aside>
+
+        <!-- Main Chat Area -->
+        <section class="chat-panel">
+            <header class="chat-header">
+                <div class="header-info">
+                    <h2>Customer Support Assistant</h2>
+                    <p>Automated Enterprise Resolution • Instant Response</p>
+                </div>
+                <button id="mobile-reset-btn" class="icon-btn" title="Reset Chat">↺ Reset</button>
+            </header>
+
+            <!-- Error Banner -->
+            <div id="error-banner" class="error-banner hidden" role="alert">
+                <span id="error-text">An error occurred.</span>
+                <button id="close-error" aria-label="Dismiss error">✕</button>
+            </div>
+
+            <!-- Messages Feed -->
+            <div id="chat-messages" class="chat-messages">
+                <div class="message assistant-message">
+                    <div class="avatar">AI</div>
+                    <div class="bubble">
+                        <p>Hello! Welcome to <strong>AuraTech Enterprise Support</strong>. 👋</p>
+                        <p>I am your virtual support specialist. How can I assist you with your account, billing, or technical integration today?</p>
+                        <span class="timestamp">Just now</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <footer class="chat-input-area">
+                <form id="chat-form" class="input-wrapper">
+                    <textarea 
+                        id="user-input" 
+                        rows="1" 
+                        placeholder="Describe your issue or ask a question..." 
+                        autocomplete="off"
+                    ></textarea>
+                    <button type="submit" id="send-btn" aria-label="Send message">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+                </form>
+                <p class="disclaimer">AI responses are generated in real time. Sensitive account actions can be escalated to human agents.</p>
+            </footer>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>

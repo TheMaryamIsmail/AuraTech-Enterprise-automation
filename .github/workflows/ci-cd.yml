@@ -1,4 +1,5 @@
-name: Test and Deploy Groq Chatbot
+name: auratech
+
 
 on:
   push:
